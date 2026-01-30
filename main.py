@@ -14,8 +14,9 @@ def get_hostname():
 def get_system_info():
     system = platform.system()
     kernel = platform.release()
-    compiler = subprocess.getoutput("clang --version").split("\n")[0]
+    compiler = platform.python_compiler()
     return system, kernel, compiler
+
 
 
 def get_cpu_info():
